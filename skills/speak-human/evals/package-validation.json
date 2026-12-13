@@ -1,0 +1,9 @@
+{
+  "version": "v11",
+  "frontmatter": "pass",
+  "name_and_description": "pass",
+  "unfinished_scaffold": "none",
+  "ui_metadata": "pass",
+  "snapshot_sha256": "757fc57aded46b95cb5ff792bb06afdd83def5328fdb42382c44d58e109e01b4",
+  "validation_method": "按本次已读取的skill-creator规则直接检查。原quick_validate.py在v10检查通过后从环境消失，搜索未找到；未重建或改动系统技能。"
+}

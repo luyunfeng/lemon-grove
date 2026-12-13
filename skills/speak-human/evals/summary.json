@@ -1,0 +1,19 @@
+{
+  "rounds": 11,
+  "development_records": 22,
+  "snapshot_count": 12,
+  "final_suite_cases": 16,
+  "fidelity": {
+    "pass": 14,
+    "uncertain": 2
+  },
+  "ai_mean": 0.0625,
+  "logic_mean": 9.875,
+  "uncertain_ids": [
+    "holdout-04",
+    "B05"
+  ],
+  "diagnosis_control": "pass",
+  "evaluation": "同模型独立上下文评审，非人类评价；最后一轮针对改动的诊断模式复测，15条改写沿用v10结果。",
+  "skill_sha256": "757fc57aded46b95cb5ff792bb06afdd83def5328fdb42382c44d58e109e01b4"
+}

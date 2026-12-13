@@ -1,0 +1,122 @@
+[
+  {
+    "candidate_id": "C01",
+    "source": "v00",
+    "original_id": "B02"
+  },
+  {
+    "candidate_id": "C02",
+    "source": "v00",
+    "original_id": "B08"
+  },
+  {
+    "candidate_id": "C03",
+    "source": "v08",
+    "original_id": "B01"
+  },
+  {
+    "candidate_id": "C04",
+    "source": "v08",
+    "original_id": "holdout-02"
+  },
+  {
+    "candidate_id": "C05",
+    "source": "v00",
+    "original_id": "B05"
+  },
+  {
+    "candidate_id": "C06",
+    "source": "v00",
+    "original_id": "B03"
+  },
+  {
+    "candidate_id": "C07",
+    "source": "v08",
+    "original_id": "holdout-01"
+  },
+  {
+    "candidate_id": "C08",
+    "source": "v08",
+    "original_id": "B08"
+  },
+  {
+    "candidate_id": "C09",
+    "source": "v00",
+    "original_id": "B04"
+  },
+  {
+    "candidate_id": "C10",
+    "source": "v08",
+    "original_id": "B03"
+  },
+  {
+    "candidate_id": "C11",
+    "source": "v00",
+    "original_id": "B06"
+  },
+  {
+    "candidate_id": "C12",
+    "source": "v08",
+    "original_id": "B05"
+  },
+  {
+    "candidate_id": "C13",
+    "source": "v08",
+    "original_id": "holdout-06"
+  },
+  {
+    "candidate_id": "C14",
+    "source": "v08",
+    "original_id": "holdout-08"
+  },
+  {
+    "candidate_id": "C15",
+    "source": "v08",
+    "original_id": "holdout-03"
+  },
+  {
+    "candidate_id": "C16",
+    "source": "v08",
+    "original_id": "B06"
+  },
+  {
+    "candidate_id": "C17",
+    "source": "v00",
+    "original_id": "B01"
+  },
+  {
+    "candidate_id": "C18",
+    "source": "v08",
+    "original_id": "holdout-05"
+  },
+  {
+    "candidate_id": "C19",
+    "source": "v08",
+    "original_id": "B02"
+  },
+  {
+    "candidate_id": "C20",
+    "source": "v08",
+    "original_id": "holdout-07"
+  },
+  {
+    "candidate_id": "C21",
+    "source": "v08",
+    "original_id": "B04"
+  },
+  {
+    "candidate_id": "C22",
+    "source": "v00",
+    "original_id": "B07"
+  },
+  {
+    "candidate_id": "C23",
+    "source": "v08",
+    "original_id": "B07"
+  },
+  {
+    "candidate_id": "C24",
+    "source": "v08",
+    "original_id": "holdout-04"
+  }
+]

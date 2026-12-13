@@ -1,0 +1,87 @@
+{
+  "version": "v08",
+  "checks": [
+    {
+      "id": "holdout-01",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-02",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-03",
+      "lock_count": 2,
+      "missing": []
+    },
+    {
+      "id": "holdout-04",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-05",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-06",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-07",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-08",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B01",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B02",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B03",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B04",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B05",
+      "lock_count": 2,
+      "missing": []
+    },
+    {
+      "id": "B06",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B07",
+      "lock_count": 0,
+      "missing": []
+    },
+    {
+      "id": "B08",
+      "lock_count": 0,
+      "missing": []
+    }
+  ],
+  "fenced_code_comparison": "pass after removing Markdown list indentation",
+  "limitations": "只能检查锁定内容，不能证明语义一致。"
+}

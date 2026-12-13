@@ -9,37 +9,44 @@ type PublishedSnapshot = NonNullable<
 
 const published = publication as PublishedSnapshot;
 const repository = "luyunfeng/lemon-grove";
-const publishedRevision = "d21eec3e56599f90c5bef6bdd2f6f482be20edf5";
+const publishedRevision = "e7335221a0cf0d8ab8403cc0363425c4df213081";
 const expectedIds = [
   "wiki/overview",
   "wiki/concepts/agentic-engineering",
   "wiki/concepts/context-engineering",
   "wiki/concepts/harness-engineering",
   "wiki/concepts/verification",
+  "wiki/concepts/code-review-at-agent-scale",
   "wiki/concepts/loop-engineering",
   "wiki/concepts/goal-vs-plan",
   "wiki/concepts/spec-driven-development",
   "wiki/concepts/sub-agent-orchestration",
+  "wiki/concepts/multiagent-platform-problems",
+  "wiki/concepts/super-agent-architecture",
   "wiki/concepts/rule-enforcement-layers",
   "wiki/concepts/compound-engineering",
   "wiki/concepts/confidence-in-prompts",
   "wiki/concepts/agent-tool-interface",
   "wiki/concepts/agent-native-doc",
+  "wiki/concepts/understanding-artifacts",
   "wiki/concepts/agent-skill",
   "wiki/concepts/agent-skill-design",
   "wiki/concepts/skill-self-evolution",
   "wiki/concepts/recursive-self-improvement",
   "wiki/concepts/verifiable-rewards",
   "wiki/concepts/model-evaluation",
+  "wiki/concepts/llm-serving-cache",
   "wiki/concepts/llm-wiki-pattern",
   "wiki/concepts/open-knowledge-format",
   "wiki/concepts/knowledge-base-design",
+  "wiki/concepts/movement-breaks",
   "wiki/entities/claude-code",
   "wiki/entities/codex",
   "wiki/entities/claude-models",
   "wiki/entities/ecc",
   "wiki/entities/superpowers",
   "wiki/entities/mattpocock-skills",
+  "wiki/entities/deepseek-harness",
   "wiki/roadmaps/agent-workflow-practice",
   "wiki/roadmaps/lillog-reading-path",
 ];
@@ -83,11 +90,11 @@ describe("GitHub publication", () => {
     expect(publication.source.cacheSeconds).toBeGreaterThan(0);
   });
 
-  it("contains exactly the 31 allowed knowledge pages at that same revision", () => {
+  it("contains exactly the allowed knowledge pages at that same revision", () => {
     const ids = publication.notes.map((note) => note.id);
-    expect(ids).toHaveLength(31);
-    expect(new Set(ids).size).toBe(31);
-    expect([...ids].sort()).toEqual([...expectedIds].sort());
+    expect(ids).toHaveLength(expectedIds.length);
+    expect(new Set(ids).size).toBe(expectedIds.length);
+    expect(ids).toEqual(expectedIds);
     const entityIds = new Set(
       ids.filter((id) => id.startsWith("wiki/entities/"))
         .map((id) => id.slice("wiki/entities/".length)),
@@ -115,12 +122,12 @@ describe("GitHub publication", () => {
     }
   });
 
-  it("loads the real 31-page production publication without a token or network", async () => {
+  it("loads the real production publication without a token or network", async () => {
     // No mock of the publication or loader: this exercises the production default.
     const result = await loadKnowledge();
     expect(result.status).toBe("ready");
     expect(result.source).toEqual(publication.source);
-    expect(result.notes).toHaveLength(31);
+    expect(result.notes).toHaveLength(expectedIds.length);
     expect(result.notes).toEqual(publication.notes);
   });
 

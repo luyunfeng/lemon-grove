@@ -1,0 +1,12 @@
+{
+  "version": "v12",
+  "snapshot_sha256": "f1584949f649b74c6c5bb0c5c021b2d377f8cb02d98b04d084cd57d066fdab68",
+  "checks": {
+    "primary_numbered_items": 3,
+    "secondary_bullets": 4,
+    "format_only_body_unchanged": true,
+    "skill_creator_validator": "pass",
+    "history_and_links": "pass"
+  },
+  "evaluation_scope": "仅验证本次格式校准；未重跑历史独立评审。"
+}

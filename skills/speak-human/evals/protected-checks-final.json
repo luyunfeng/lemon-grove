@@ -1,0 +1,106 @@
+{
+  "snapshot_sha256": "d4860f21a30cf80ff6a01948ea9add1384879f177eb60d8f76c20280138a1468",
+  "case_count": 16,
+  "cases": [
+    {
+      "id": "holdout-01",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-02",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-03",
+      "input_unchanged": true,
+      "locks_checked": 2,
+      "missing": []
+    },
+    {
+      "id": "holdout-04",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-05",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-06",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-07",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "holdout-08",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B01",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B02",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B03",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B04",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B05",
+      "input_unchanged": true,
+      "locks_checked": 2,
+      "missing": []
+    },
+    {
+      "id": "B06",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B07",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    },
+    {
+      "id": "B08",
+      "input_unchanged": true,
+      "locks_checked": 0,
+      "missing": []
+    }
+  ],
+  "fenced_code": "pass after removing Markdown nesting indentation",
+  "preserved_headings_numbering_checkboxes": "pass",
+  "ui_metadata": "pass",
+  "limitation": "机械验证不证明语义等价，语义评分另见final-review.json。"
+}

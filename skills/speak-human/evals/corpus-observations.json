@@ -1,0 +1,58 @@
+{
+  "dataset": "Hello-SimpleAI/HC3-Chinese",
+  "file": "open_qa.jsonl",
+  "url": "https://huggingface.co/datasets/Hello-SimpleAI/HC3-Chinese/resolve/main/open_qa.jsonl",
+  "observed_date": "2026-10-02",
+  "sample_method": "顺序读取前8个JSONL记录，零基行号0至7；便利抽样，非随机样本",
+  "sample_count": 8,
+  "use": "定性设计观察，不作为检测准确率或改写效果评测；不把同题真人回答当模型答案的等义改写",
+  "observations": [
+    {
+      "row": 0,
+      "topic": "游戏角色设置",
+      "note": "具体上下文与泛化答复差异较大；列表形式不能弥补上下文缺失。"
+    },
+    {
+      "row": 1,
+      "topic": "设备画面比较",
+      "note": "模型答复多次回到同一比较结论；真人答复包含个人取舍。"
+    },
+    {
+      "row": 2,
+      "topic": "车辆改装",
+      "note": "双方答案细节差异明显；没有事实核查不能把更具体等同于更正确。"
+    },
+    {
+      "row": 3,
+      "topic": "游戏物品",
+      "note": "模型承认不了解；自然化不能用另一答案的细节填充原稿。"
+    },
+    {
+      "row": 4,
+      "topic": "号码与余额",
+      "note": "有的答案很短且有条件；有的长但包含多个推测，不宜仅凭长短判质量。"
+    },
+    {
+      "row": 5,
+      "topic": "皮肤问题",
+      "note": "真人答案也有模板式求好评结尾；未核查医学建议，不把任何答案用于改写示范。"
+    },
+    {
+      "row": 6,
+      "topic": "饮食问题",
+      "note": "真人答案也会引用模糊权威；作者类别不是风格规则的真值。"
+    },
+    {
+      "row": 7,
+      "topic": "住宿咨询",
+      "note": "局部具体信息与泛化建议并存；事实新旧及正确性未核查。"
+    }
+  ],
+  "limitations": [
+    "样本仅8条且为历史问答",
+    "原始回答不保证等义",
+    "没有检测模型训练或统计显著性分析",
+    "仅保存观察，不附原始语料正文"
+  ],
+  "dataset_revision_at_observation": "09a687b8dc164b89e7df95abf15df3b216bc31c2"
+}
