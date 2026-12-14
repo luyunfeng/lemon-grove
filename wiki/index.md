@@ -18,6 +18,8 @@
 - [多 Agent 规模化的平台工程问题](concepts/multiagent-platform-problems.md) — 规模化前要先解决四类平台问题：Agent 负载的基础设施、身份与授权、安全与隔离、监控与熔断
 - [Super-agent 架构](concepts/super-agent-architecture.md) — 跨会话连续、事件驱动、存算分离的持续在线 Agent 系统设计；Session 是实现细节而非用户认知负担
 - [约束的强制分层（Rule Enforcement Layers）](concepts/rule-enforcement-layers.md) — 约束分建议、流程、硬拦截三层；能确定性检查的不靠模型记住
+- [Agent 环境工程（Agent Environment Engineering）](concepts/agent-environment-engineering.md) — Harness 趋于标准化后，落地深度取决于业务侧的环境：边界契约、验收门禁、四层约束方法与三个演进阶段
+- [交付快环与进化慢环（Dual-Loop）](concepts/dual-loop-agent-environment.md) — 快环产出业务结果，慢环消费返工去改约束；夜间复盘、三振晋升，以及只升不降的缺口
 - [Compound Engineering（复利工程）](concepts/compound-engineering.md) — 把每次工作沉淀成可复用资产，让下一次同类工作更容易
 - [提示词中的置信度](concepts/confidence-in-prompts.md) — 让模型输出置信度，用来自我校准、决策路由和聚焦人工验证
 - [Agent 工具接口（CLI 优先，MCP 作薄适配层）](concepts/agent-tool-interface.md) — CLI 是 Agent 最好用的工具接口，MCP 作薄适配层；后端也要为 CLI 设计，跨 Agent 委派走 A2A
