@@ -16,7 +16,7 @@ entities: [claude-code, codex, ecc, superpowers]
 | Agent Skills | 能判断什么值得做成 Skill、怎么写、怎么测；自进化还停留在理解原理 | Agent Skill |
 | 模型训练与评测 | 理解可验证奖励为什么让 Coding 先突破，会读模型发布和评测榜单 | 可验证奖励 |
 | 个人知识管理 | 本库就是实践：一页一个知识点，关联靠标签和实体来找 | LLM Wiki 模式 |
-| 工具与项目 | Claude Code、Codex 日常在用；ECC、Superpowers 等框架拿来借鉴做法 | Claude Code |
+| 工具与项目 | Claude Code、Codex 日常在用；ECC、Superpowers 等框架拿来借鉴做法；Orca 看它怎么把 bot 接进日常流程 | Claude Code |
 
 ## 正在做
 - 照着「Agent 工作流实践路线」，用减法搭一个能反复跑通的最小闭环。

@@ -15,6 +15,7 @@
 - [目标驱动与计划驱动（Goal vs Plan）](concepts/goal-vs-plan.md) — 事前定步骤与事后验目标两种控制方式，各自适用的场景
 - [Spec 驱动开发与执行前校准（Vibe / Plan / Spec）](concepts/spec-driven-development.md) — 执行前校准的光谱 Vibe → Plan → Spec，以及从澄清到规格到任务的流水线
 - [子 Agent 编排（Sub-agents / Multi-Agent）](concepts/sub-agent-orchestration.md) — 用子 Agent 隔离上下文、分离实现与检查；拆分边界、通信、汇总与治理，模型编排、脚本编排、跨模型混合
+- [并行留给做决定（Parallelism for Decisions）](concepts/parallelism-for-decisions.md) — 多模型做同一件事的收益集中在设计、系统取舍和合并前终审；模型变强后写代码一个就够
 - [多 Agent 规模化的平台工程问题](concepts/multiagent-platform-problems.md) — 规模化前要先解决四类平台问题：Agent 负载的基础设施、身份与授权、安全与隔离、监控与熔断
 - [Super-agent 架构](concepts/super-agent-architecture.md) — 跨会话连续、事件驱动、存算分离的持续在线 Agent 系统设计；Session 是实现细节而非用户认知负担
 - [约束的强制分层（Rule Enforcement Layers）](concepts/rule-enforcement-layers.md) — 约束分建议、流程、硬拦截三层；能确定性检查的不靠模型记住
@@ -53,6 +54,7 @@
 - [Superpowers](entities/superpowers.md) — 纪律型 Skill 框架：七步工作流、三层强制、TDD for Skills
 - [mattpocock/skills](entities/mattpocock-skills.md) — 小而可组合的 Skill 工具箱：wayfinder → grill → to-spec → to-tickets → implement
 - [DeepSeek Harness](entities/deepseek-harness.md) — DeepSeek 的 Agent harness：Super-agent 双层架构与事件驱动实践的载体，附开源原型
+- [Orca](entities/orca.md) — 开源的跨 harness 编排工具：单条对话、worktree、bot 三层，跨厂商订阅自动切换，bot 有使命和记忆、会主动找活
 
 ## 学习路线
 - [Agent 工作流实践路线：用减法搭最小闭环](roadmaps/agent-workflow-practice.md) — 用减法搭一个能反复跑通的 plan → change → verify → review → handoff 闭环
