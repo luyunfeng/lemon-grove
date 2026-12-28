@@ -106,7 +106,7 @@ def render_tweet(t):
     q = t.get("quote")
     if q:
         who = (q.get("author") or {}).get("screen_name")
-        out.append("引用" + (f" @{who}" if who else "") + ": " + render_tweet(q))
+        out.append("引用" + (f" @{who} {q.get('url')}" if who else "") + ": " + render_tweet(q))
     return "\n\n".join(x for x in out if x)
 
 
