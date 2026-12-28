@@ -16,6 +16,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 
@@ -30,6 +31,10 @@ def get(url, direct=False):
         return r.read().decode("utf-8", "replace")
 
 
+class BadRequest(RuntimeError):
+    """接口明确拒绝这个请求（HTTP 400），重试没有意义。"""
+
+
 def get_x(path, tries=5):
     """取 fxtwitter 接口的 JSON。镜像对存在的内容也会偶发 404/500 或截断响应，所以都重试。"""
     for i in range(tries):
@@ -38,11 +43,15 @@ def get_x(path, tries=5):
             if data.get("code", 200) == 200:
                 return data
             err = f"code {data.get('code')}"
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                raise BadRequest(f"fxtwitter {path} 返回 400，帖子可能不存在，请检查链接") from e
+            err = e
         except (OSError, http.client.HTTPException, ValueError) as e:
             err = e
         if i < tries - 1:
             time.sleep(1 + i)
-    raise RuntimeError(f"fxtwitter {path} 重试 {tries} 次仍失败: {err}")
+    raise RuntimeError(f"fxtwitter {path} 重试 {tries} 次仍失败，内容可能不存在，也可能是镜像临时故障: {err}")
 
 
 def render_article(a):
@@ -117,6 +126,8 @@ def fetch_x(u):
     try:
         data = get_x(f"/2/thread/{m.group(2)}")
         tweets = data.get("thread") or [data["status"]]
+    except BadRequest:
+        raise
     except RuntimeError as e:
         print(f"警告: 串推接口不可用，只取到单条，可能缺后续: {e}", file=sys.stderr)
         tweets = [get_x(f"/{m.group(1)}/status/{m.group(2)}")["tweet"]]
