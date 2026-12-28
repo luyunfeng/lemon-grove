@@ -95,6 +95,8 @@ def render_article(a):
 
 
 def render_tweet(t):
+    if t.get("type") == "tombstone":  # 已删除、受限，或引用嵌套太深没有展开
+        return f"[没取到这条推文: {t.get('url')}]"
     out = [t.get("text", "")]
     if t.get("article"):
         out.append(render_article(t["article"]))
@@ -103,8 +105,8 @@ def render_tweet(t):
         out.append(f"[{'图片' if m.get('type') == 'photo' else '视频'}: {m.get('url')}" + (f" 说明: {alt}" if alt else "") + "]")
     q = t.get("quote")
     if q:
-        who = (q.get("author") or {}).get("screen_name", "未知")
-        out.append(f"引用 @{who}: " + render_tweet(q))
+        who = (q.get("author") or {}).get("screen_name")
+        out.append("引用" + (f" @{who}" if who else "") + ": " + render_tweet(q))
     return "\n\n".join(x for x in out if x)
 
 
