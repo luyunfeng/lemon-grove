@@ -55,6 +55,7 @@
 - [mattpocock/skills](entities/mattpocock-skills.md) — 小而可组合的 Skill 工具箱：wayfinder → grill → to-spec → to-tickets → implement
 - [DeepSeek Harness](entities/deepseek-harness.md) — DeepSeek 的 Agent harness：Super-agent 双层架构与事件驱动实践的载体，附开源原型
 - [Orca](entities/orca.md) — 开源的跨 harness 编排工具：单条对话、worktree、bot 三层，跨厂商订阅自动切换，bot 有使命和记忆、会主动找活
+- [pstack](entities/pstack.md) — Cursor 的 Agent 工作流插件：原则名转向、22 个 playbook、项目本地验证 skill、纠错阶梯与无人值守契约
 
 ## 学习路线
 - [Agent 工作流实践路线：用减法搭最小闭环](roadmaps/agent-workflow-practice.md) — 用减法搭一个能反复跑通的 plan → change → verify → review → handoff 闭环

@@ -2,7 +2,7 @@
 title: 子 Agent 编排（Sub-agents / Multi-Agent）
 type: concept
 tags: [multi-agent, context-engineering, verification]
-entities: [claude-code, codex, claude-models, ecc, superpowers]
+entities: [claude-code, codex, claude-models, ecc, superpowers, pstack]
 ---
 
 # 子 Agent 编排（Sub-agents / Multi-Agent）
@@ -152,6 +152,21 @@ A2A 的核心概念：
 
 ### 推荐顺序
 先用子 Agent 解决上下文污染，再考虑用脚本编排做规模化，最后才上跨模型混合。简单的单文件修改、纯文字润色、没有明确边界的发散讨论，不需要子 Agent。
+
+### 新起还是复用
+- **默认新起**：修复轮、跟进、重试、下一个队列项都新开一个子 Agent，把原始简报、后续指令、上一个 Agent 的报告和分支交给它。旧上下文会带来锚定，也会让失败假设继续传播。
+- **只在状态难搬时复用**：checkout、未提交改动、还在运行的进程这类状态留在子 Agent 里，搬走成本高时才恢复原来的子 Agent；其余情况新开一个更干净。
+- **包装子 Agent**：给每类 delegate 一个明确的包装类型，开工前必须先完整读本任务的主 skill 和原则索引；换成通用子 Agent 跳过这一步，行为会漂移。
+
+### 并行任务的三种形态
+| 方式 | 做什么 | 不做什么 |
+|---|---|---|
+| 同题多候选（arena） | N 个子 Agent 做同一个设计或代码任务，各自独立目录，跨厂商评委打分，选一个基线并吸收落选者的好点子 | 不用于覆盖不同切片 |
+| 切片/竞速并行（swarm） | 按独立切片、覆盖矩阵或预先声明的竞速分支并行，各自交 PASS / ISSUES / BLOCKED，汇总一份报告 | 不做同题比稿和基线选择 |
+| 证伪式评审（interrogate） | 多个不同模型当对手尝试打破变更，只保留能用真实运行复现的发现，列出每个对手丢掉多少条及原因 | 不自动改代码，也不把未复现的猜测算作发现 |
+
+### 按角色配模型
+把代码、判断/文案、评审面板、机械 worker 分开配模型；评审面板可以跨厂商，让不同厂商的模型看同一件事。配置写成一份常驻规则，skill 读取它；角色缺省时回退内置默认；预算档位统一升降，并设上限。模型换代后重新跑配置，不把具体型号硬编码进 skill。
 
 ## 边界与误区
 

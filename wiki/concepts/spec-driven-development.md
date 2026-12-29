@@ -2,7 +2,7 @@
 title: Spec 驱动开发与执行前校准（Vibe / Plan / Spec）
 type: concept
 tags: [spec, workflow, verification]
-entities: [mattpocock-skills, superpowers]
+entities: [mattpocock-skills, superpowers, pstack]
 ---
 
 # Spec 驱动开发与执行前校准（Vibe / Plan / Spec）
@@ -56,6 +56,11 @@ OpenSpec 是一个面向 AI 编码助手的 Spec 驱动开发工具，理念是�
 6. **按复杂度选重量**：小改动 Vibe 即可，中等不确定性用 Plan，长期复杂变更上完整 Spec。
 
 最轻的一端，可以把同样的精神压缩成两条执行习惯：**Think Before Coding**（不替用户补假设，有歧义就问，有取舍就讲）和 **Goal-Driven Execution**（把命令式任务改写成可验证的成功标准，先定验证方式再改，多步任务先列短计划和验收点）。
+
+### 另一种做法：把代码当 spec
+有一种工作流明确不提供规划 skill，理由是「最好的 spec 是代码」。做法是：开放问题先用原型回答，设计定下来之后再写计划；共享代码先写用户视角的 README 或教程，再反推实现。它的前提是抽象的、没有代码支撑的计划会让对抗评审制造不会发生的风险，而原型能在便宜的时候解决问题。
+
+两种做法的取舍：Spec 先行适合需求边界复杂、跨团队对齐、返工代价高的任务；代码先行或原型先行适合路线不确定、可以低成本试错、需要观察才能决定的场景。两者都需要一个可检查的完成定义，区别在于把校准写在文字里，还是放在运行的原型里。
 
 ## 边界与误区
 - **Spec 越重越好？不是**。完整 Spec 对小需求是负担；需要时应能回退，灵活性优先于刚性推进。
